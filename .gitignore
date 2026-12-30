@@ -1,0 +1,20 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local configuration
+config/local.php
+
+# Uploaded private files
+uploads/
+storage/

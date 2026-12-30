@@ -1,0 +1,3 @@
+The included JUMAS_Complete_Database.sql is the original schema reference.
+It contains DROP TABLE statements and will erase existing data if re-imported.
+Because your jumas_db database has already been imported, DO NOT import this file again.
