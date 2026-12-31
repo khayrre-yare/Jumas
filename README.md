@@ -1,5 +1,12 @@
 # JUMAS - University Asset Management System
 
+#gruop members:
+1.Daahir xasan jaamac ID c1231136
+ 2.Muad Ahmed Mohamed Id: C1231097
+2.Maxamed Ali Omar Id: c 1231076
+ 3.Safia Abdirahman Ahmed C1231030
+ 4.saddam husseain mohamed: Id c1231038
+
 JUMAS is a private PHP and MySQL application for managing university assets across campuses. It uses the existing `jumas_db` database and the agreed six-section interface.
 
 ## Requirements
